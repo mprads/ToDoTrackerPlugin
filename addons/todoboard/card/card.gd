@@ -15,7 +15,9 @@ func set_item(value: ToDoItem) -> void:
 		await ready
 
 	todo_item = value
-	path_label.text = value.script_path
+	path_label.text = Util.beginning_ellipsis(value.script_path, path_label)
+	
+	
 	path_label.pressed.connect(_on_button_pressed)
 	body.text = value.description
 

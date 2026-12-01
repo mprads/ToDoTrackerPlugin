@@ -46,14 +46,13 @@ size_flags_horizontal = 6
 theme_override_colors/font_color = Color(0.58909494, 0.589096, 0.5890952, 1)
 theme_override_font_sizes/font_size = 20
 text = "Todo"
-underline = 1
-text_overrun_behavior = 3
 
 [node name="HSeparator" type="HSeparator" parent="MarginContainer/VBoxContainer" unique_id=533405796]
 layout_mode = 2
 
 [node name="Body" type="Label" parent="MarginContainer/VBoxContainer" unique_id=701350850]
 unique_name_in_owner = true
+custom_minimum_size = Vector2(250, 0)
 layout_mode = 2
 text = "Lorem ipsum odor amet, consectetuer adipiscing elit."
 vertical_alignment = 1
