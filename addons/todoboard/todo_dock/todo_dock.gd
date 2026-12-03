@@ -22,7 +22,7 @@ func build_tree(todos: Dictionary) -> void:
 
 	for file: String in todos:
 		var file_tree_item := tree.create_item(root)
-		file_tree_item.set_text(0, file)
+		file_tree_item.set_text(0,  Util.beginning_ellipsis(file, tree.get_column_width(0)))
 		file_tree_item.add_button(0, FILE_ICON, -1, false, "Open File")
 		file_tree_item.set_metadata(0, { "path": file, "line": 0 })
 
